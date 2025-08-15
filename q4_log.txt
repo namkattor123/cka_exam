@@ -1,0 +1,10 @@
+namkattor0612@cp1:~$ kubectl logs pod2 -n question4 -c c2 --tail=10
+Fri Aug 15 09:49:14 UTC 2025
+Fri Aug 15 09:49:19 UTC 2025
+Fri Aug 15 09:49:24 UTC 2025
+Fri Aug 15 09:49:29 UTC 2025
+Fri Aug 15 09:49:34 UTC 2025
+Fri Aug 15 09:49:39 UTC 2025
+Fri Aug 15 09:49:44 UTC 2025
+Fri Aug 15 09:49:49 UTC 2025
+Fri Aug 15 09:49:54 UTC 2025

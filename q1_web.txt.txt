@@ -1,0 +1,4 @@
+namkattor0612@cp1:~$ curl http://10.148.0.6:32716
+Hello, world!
+Version: 2.0.0
+hello-world-7f5b66d6cd-mxmdh
